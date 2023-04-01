@@ -1,1 +1,1 @@
-ppp
+Si a ambas las relaciono con variables puedo decir que cuando hablamos de memoria estática nos referimos a un espacio de memoria que siempre permanece igual y es de la variable, no lo podemos cambiar en tiempo de ejecución del programa, básicamente a ese espacio de memoria la variable lo adquiere al declarar la misma. 
